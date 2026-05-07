@@ -1,0 +1,213 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ClassTime\\source\\repos\\mvctask1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{178D5DC4-0482-404D-A126-51ED8EFCDF61}|mvctask1\\mvctask1.csproj|c:\\users\\classtime\\source\\repos\\mvctask1\\mvctask1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{178D5DC4-0482-404D-A126-51ED8EFCDF61}|mvctask1\\mvctask1.csproj|solutionrelative:mvctask1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{178D5DC4-0482-404D-A126-51ED8EFCDF61}|mvctask1\\mvctask1.csproj|c:\\users\\classtime\\source\\repos\\mvctask1\\mvctask1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{178D5DC4-0482-404D-A126-51ED8EFCDF61}|mvctask1\\mvctask1.csproj|solutionrelative:mvctask1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{178D5DC4-0482-404D-A126-51ED8EFCDF61}|mvctask1\\mvctask1.csproj|c:\\users\\classtime\\source\\repos\\mvctask1\\mvctask1\\viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{178D5DC4-0482-404D-A126-51ED8EFCDF61}|mvctask1\\mvctask1.csproj|solutionrelative:mvctask1\\viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{178D5DC4-0482-404D-A126-51ED8EFCDF61}|mvctask1\\mvctask1.csproj|c:\\users\\classtime\\source\\repos\\mvctask1\\mvctask1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{178D5DC4-0482-404D-A126-51ED8EFCDF61}|mvctask1\\mvctask1.csproj|solutionrelative:mvctask1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{178D5DC4-0482-404D-A126-51ED8EFCDF61}|mvctask1\\mvctask1.csproj|c:\\users\\classtime\\source\\repos\\mvctask1\\mvctask1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{178D5DC4-0482-404D-A126-51ED8EFCDF61}|mvctask1\\mvctask1.csproj|solutionrelative:mvctask1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{178D5DC4-0482-404D-A126-51ED8EFCDF61}|mvctask1\\mvctask1.csproj|c:\\users\\classtime\\source\\repos\\mvctask1\\mvctask1\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{178D5DC4-0482-404D-A126-51ED8EFCDF61}|mvctask1\\mvctask1.csproj|solutionrelative:mvctask1\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{178D5DC4-0482-404D-A126-51ED8EFCDF61}|mvctask1\\mvctask1.csproj|c:\\users\\classtime\\source\\repos\\mvctask1\\mvctask1\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{178D5DC4-0482-404D-A126-51ED8EFCDF61}|mvctask1\\mvctask1.csproj|solutionrelative:mvctask1\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{178D5DC4-0482-404D-A126-51ED8EFCDF61}|mvctask1\\mvctask1.csproj|c:\\users\\classtime\\source\\repos\\mvctask1\\mvctask1\\models\\baseentity\\base.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{178D5DC4-0482-404D-A126-51ED8EFCDF61}|mvctask1\\mvctask1.csproj|solutionrelative:mvctask1\\models\\baseentity\\base.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{178D5DC4-0482-404D-A126-51ED8EFCDF61}|mvctask1\\mvctask1.csproj|c:\\users\\classtime\\source\\repos\\mvctask1\\mvctask1\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{178D5DC4-0482-404D-A126-51ED8EFCDF61}|mvctask1\\mvctask1.csproj|solutionrelative:mvctask1\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{178D5DC4-0482-404D-A126-51ED8EFCDF61}|mvctask1\\mvctask1.csproj|c:\\users\\classtime\\source\\repos\\mvctask1\\mvctask1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{178D5DC4-0482-404D-A126-51ED8EFCDF61}|mvctask1\\mvctask1.csproj|solutionrelative:mvctask1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{178D5DC4-0482-404D-A126-51ED8EFCDF61}|mvctask1\\mvctask1.csproj|c:\\users\\classtime\\source\\repos\\mvctask1\\mvctask1\\migrations\\20260507094648_mymigrations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{178D5DC4-0482-404D-A126-51ED8EFCDF61}|mvctask1\\mvctask1.csproj|solutionrelative:mvctask1\\migrations\\20260507094648_mymigrations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{178D5DC4-0482-404D-A126-51ED8EFCDF61}|mvctask1\\mvctask1.csproj|c:\\users\\classtime\\source\\repos\\mvctask1\\mvctask1\\migrations\\20260507094618_mymigrationsdfghjk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{178D5DC4-0482-404D-A126-51ED8EFCDF61}|mvctask1\\mvctask1.csproj|solutionrelative:mvctask1\\migrations\\20260507094618_mymigrationsdfghjk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20260507094648_myMigrations.cs",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\source\\repos\\mvctask1\\mvctask1\\Migrations\\20260507094648_myMigrations.cs",
+              "RelativeDocumentMoniker": "mvctask1\\Migrations\\20260507094648_myMigrations.cs",
+              "ToolTip": "C:\\Users\\ClassTime\\source\\repos\\mvctask1\\mvctask1\\Migrations\\20260507094648_myMigrations.cs",
+              "RelativeToolTip": "mvctask1\\Migrations\\20260507094648_myMigrations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T09:46:48.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20260507094618_myMigrationsdfghjk.cs",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\source\\repos\\mvctask1\\mvctask1\\Migrations\\20260507094618_myMigrationsdfghjk.cs",
+              "RelativeDocumentMoniker": "mvctask1\\Migrations\\20260507094618_myMigrationsdfghjk.cs",
+              "ToolTip": "C:\\Users\\ClassTime\\source\\repos\\mvctask1\\mvctask1\\Migrations\\20260507094618_myMigrationsdfghjk.cs",
+              "RelativeToolTip": "mvctask1\\Migrations\\20260507094618_myMigrationsdfghjk.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T09:46:18.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\source\\repos\\mvctask1\\mvctask1\\appsettings.json",
+              "RelativeDocumentMoniker": "mvctask1\\appsettings.json",
+              "ToolTip": "C:\\Users\\ClassTime\\source\\repos\\mvctask1\\mvctask1\\appsettings.json",
+              "RelativeToolTip": "mvctask1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-07T09:35:20.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeVM.cs",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\source\\repos\\mvctask1\\mvctask1\\ViewModels\\HomeVM.cs",
+              "RelativeDocumentMoniker": "mvctask1\\ViewModels\\HomeVM.cs",
+              "ToolTip": "C:\\Users\\ClassTime\\source\\repos\\mvctask1\\mvctask1\\ViewModels\\HomeVM.cs",
+              "RelativeToolTip": "mvctask1\\ViewModels\\HomeVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T09:31:03.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\source\\repos\\mvctask1\\mvctask1\\DAL\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "mvctask1\\DAL\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ClassTime\\source\\repos\\mvctask1\\mvctask1\\DAL\\AppDbContext.cs",
+              "RelativeToolTip": "mvctask1\\DAL\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T08:44:42.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Base.cs",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\source\\repos\\mvctask1\\mvctask1\\Models\\BaseEntity\\Base.cs",
+              "RelativeDocumentMoniker": "mvctask1\\Models\\BaseEntity\\Base.cs",
+              "ToolTip": "C:\\Users\\ClassTime\\source\\repos\\mvctask1\\mvctask1\\Models\\BaseEntity\\Base.cs",
+              "RelativeToolTip": "mvctask1\\Models\\BaseEntity\\Base.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T08:42:42.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\source\\repos\\mvctask1\\mvctask1\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "mvctask1\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\ClassTime\\source\\repos\\mvctask1\\mvctask1\\Models\\Product.cs",
+              "RelativeToolTip": "mvctask1\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T07:59:30.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\source\\repos\\mvctask1\\mvctask1\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "mvctask1\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\ClassTime\\source\\repos\\mvctask1\\mvctask1\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "mvctask1\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-07T07:51:51.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\source\\repos\\mvctask1\\mvctask1\\Program.cs",
+              "RelativeDocumentMoniker": "mvctask1\\Program.cs",
+              "ToolTip": "C:\\Users\\ClassTime\\source\\repos\\mvctask1\\mvctask1\\Program.cs",
+              "RelativeToolTip": "mvctask1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T07:44:19.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\source\\repos\\mvctask1\\mvctask1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "mvctask1\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ClassTime\\source\\repos\\mvctask1\\mvctask1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "mvctask1\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-07T07:46:00.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\source\\repos\\mvctask1\\mvctask1\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "mvctask1\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ClassTime\\source\\repos\\mvctask1\\mvctask1\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "mvctask1\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAIwL0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-07T07:44:49.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ClassTime\\source\\repos\\mvctask1\\mvctask1\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "mvctask1\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ClassTime\\source\\repos\\mvctask1\\mvctask1\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "mvctask1\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB4AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T07:44:38.334Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
